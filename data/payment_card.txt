@@ -1,0 +1,4 @@
+1|2|jdfjkrfn|3847|Visa|8|2025|1777216633705|false
+2|2|ekjmfk|3234|Visa|1|2027|1777259892541|false
+3|0|kjfhofhghvghvvhvhgvghvhgvh|null|Visa|7|2026|1777264650493|true
+4|2|kdjndkj|8729|Visa|5|2026|1777449188161|true

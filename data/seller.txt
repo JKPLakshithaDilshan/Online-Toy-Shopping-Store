@@ -1,0 +1,2 @@
+1|Toy Masterrrr|seller@toygalaxy.com||ToyGalaxy Official|true
+2|new seller |newseller@gmail.com|testtest|test store|true

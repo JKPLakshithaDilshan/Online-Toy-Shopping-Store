@@ -1,0 +1,43 @@
+# IDE and Editor
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+
+# Build and Compilation
+build/
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Gradle
+.gradle/
+gradle/
+
+# Maven
+.m2/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Database files (if applicable)
+*.db
+*.sqlite
+
+# Environment files
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.bak

@@ -1,0 +1,2 @@
+1|Test User|test@example.com|password123||123 Test St|false
+2|lakshtihaaaa|lakshtiha@gmail.com|lakshtiha||lakshtiha|true

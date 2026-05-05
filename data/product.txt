@@ -1,0 +1,9 @@
+1|1|Super Guardian Action Figure|Highly detailed articulated action figure with laser accessories.|29.99|48|client/images/action_figures.png|true
+2|1|Rainbow Unicorn Plush|Soft, cuddly unicorn with shimmering horn and wings.|19.99|92|client/images/plushies.png|true
+3|1|Solar System Robot Kit|Educational STEM kit for building a solar powered rover.|45.00|30|https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg|true
+4|1|Galactic Board Game|Strategy game for 2-4 players. Explore the universe!|34.99|40|https://images.pexels.com/photos/1018481/pexels-photo-1018481.jpeg|true
+5|1|Dino Friends Set|Set of 5 realistic dinosaur figurines for imaginative play.|24.99|57|https://images.pexels.com/photos/256660/pexels-photo-256660.jpeg|true
+6|1|Cozy Bear Plush|Classic brown teddy bear with a stylish bowtie.|15.99|80|https://images.pexels.com/photos/159825/bear-teddy-bear-soft-toy-stuffed-animal-159825.jpeg|true
+7|1|testtt|test tree|100.0|5|client/assets/products/IMG_0633.HEIC|false
+8|2|rrrr|edef|44.0|2|client/assets/products/IMG_0634.HEIC|false
+9|2|kjefkerrrrrrrrrrrrr|dckjnckj|23.0|23|client/assets/products/hq720.jpg|true
